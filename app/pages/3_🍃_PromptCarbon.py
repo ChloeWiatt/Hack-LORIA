@@ -455,7 +455,9 @@ else:
                         🌳 <b style="color: #1b5e20; font-size: 1.4em;">{entry['carbon']:.4f}</b> <span style="color: #555">gCO₂e</span>
                     </span>
                     <span style="color: #666;">
-                        💬 <b>{len(entry['response'].split())}</b> mots
+                        💬 <b>{
+        len(entry['response'].split()) if isinstance(entry['response'], str) else "?"
+    }</b> mots
                     </span>
                 </div>
             </div>
